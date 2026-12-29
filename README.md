@@ -9,3 +9,12 @@ University students often face technical problems, such as forgotten passwords, 
 - Each request gets a ticket number and a status: Open, In Progress or Resolved.
 - IT staff see all requests in one place and reply to students.
 - A short list of answers to common problems helps students solve simple issues.
+
+
+## Target Users
+- University students who need technical support.
+
+## Benefits
+- Students can send requests at any time, from anywhere.
+- Students can follow the status of each request.
+- IT staff can organize requests so none of them gets lost.
