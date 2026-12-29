@@ -13,6 +13,7 @@ University students often face technical problems, such as forgotten passwords, 
 
 ## Target Users
 - University students who need technical support.
+- IT support staff who receive and solve the requests.
 
 ## Benefits
 - Students can send requests at any time, from anywhere.
